@@ -1,0 +1,59 @@
+nohup: ignoring input
+[2026-04-04T07:41:09.032Z] [STARTUP] DLMM LP Agent starting...
+[2026-04-04T07:41:09.036Z] [STARTUP] Mode: DRY RUN
+[2026-04-04T07:41:09.036Z] [STARTUP] Model: qwen/qwen3.6-plus:free
+[2026-04-04T07:41:09.038Z] [STARTUP] Non-TTY mode — starting cron cycles immediately.
+[2026-04-04T07:41:09.071Z] [CRON] Cycles started — management every 30m, screening every 120m
+[2026-04-04T07:41:09.246Z] [INIT] Wallet: 3Jfh2wTNEAZH8pWgE75A1BAHUXsDoj32T81P4xh8t856
+[2026-04-04T07:41:09.246Z] [POSITIONS] Fetching portfolio via Meteora portfolio API...
+[2026-04-04T07:41:10.127Z] [POSITIONS] Found 1 pool(s) with open positions
+[2026-04-04T07:41:10.363Z] [AGENT] Step 1/15
+[get_my_positions] ✓ 1 positions (0ms)
+[get_wallet_balance] ✓ 0.422485 SOL (96ms)
+[2026-04-04T07:41:12.748Z] [AGENT] Step 2/15
+[get_top_candidates] ✓  pools (920ms)
+[2026-04-04T07:41:17.578Z] [AGENT] Step 3/15
+[get_pool_memory] ✓ (7ms)
+[check_smart_wallets_on_pool] ✓ (1ms)
+[get_token_narrative] ✓ (391ms)
+[get_token_holders] ✓ (947ms)
+[2026-04-04T07:41:32.990Z] [AGENT] Step 4/15
+[2026-04-04T07:41:39.699Z] [POSITIONS] Found 1 pool(s) with open positions
+[2026-04-04T07:41:49.061Z] [POSITIONS] Fetching portfolio via Meteora portfolio API...
+[2026-04-04T07:41:49.688Z] [POSITIONS] Found 1 pool(s) with open positions
+[2026-04-04T07:41:49.925Z] [SAFETY_BLOCK] deploy_position blocked: Amount 0.08 SOL is below the minimum deploy amount (0.1 SOL). Use at least 0.1 SOL.
+[2026-04-04T07:41:49.926Z] [AGENT] Step 5/15
+[2026-04-04T07:41:54.000Z] [AGENT] Blocked duplicate deploy_position call — already executed this session
+[2026-04-04T07:41:54.000Z] [AGENT] Step 6/15
+[2026-04-04T07:41:59.768Z] [AGENT] Final answer reached
+[2026-04-04T07:41:59.768Z] [AGENT] ## DEPLOY REPORT
+
+**Status: ❌ FAILED**
+
+**Reason:** The requested deploy amount of **0.08 SOL** is below the system minimum of **0.1 SOL**. The deploy was blocked and cannot be retried this session.
+
+**Candidate Selected:** BURNIE-SOL (3% fee pool)
+- Pool: `7bHEH5KgKJHdFjRNpJ4DFsjxWKxtmELQaA9g3WcZpWFJ`
+- Fee/TVL: 26.0 | Organic: 90 | Volatility: 4.07
+- Global fees: 171.3 SOL ✅ | Top 10 holders: 20.8% ✅
+- Narrative: Soviet Cold War spies theme, Toly-cited content ✅
+- No rugpull, no wash trading ✅
+
+**Wallet State:**
+- SOL: 0.422 (~$33.91)
+- Existing position: RIVERBOAT/SOL (dead, $0 value, 66h old)
+
+**Action Needed:** The deploy amount needs to be at least **0.1 SOL** to pass the minimum threshold. Next session, deploy with ≥ 0.1 SOL into this pool or update `minSolToOpen` config if smaller positions are desired.
+[2026-04-04T07:42:09.804Z] [POSITIONS] Found 1 pool(s) with open positions
+[2026-04-04T07:42:39.701Z] [POSITIONS] Found 1 pool(s) with open positions
+[2026-04-04T07:43:09.954Z] [POSITIONS] Found 1 pool(s) with open positions
+[2026-04-04T07:43:39.701Z] [POSITIONS] Found 1 pool(s) with open positions
+[2026-04-04T07:44:09.839Z] [POSITIONS] Found 1 pool(s) with open positions
+[2026-04-04T07:44:39.713Z] [POSITIONS] Found 1 pool(s) with open positions
+[2026-04-04T07:45:09.827Z] [POSITIONS] Found 1 pool(s) with open positions
+[2026-04-04T07:45:39.724Z] [POSITIONS] Found 1 pool(s) with open positions
+[2026-04-04T07:46:09.739Z] [POSITIONS] Found 1 pool(s) with open positions
+[2026-04-04T07:46:39.534Z] [POSITIONS] Found 1 pool(s) with open positions
+[2026-04-04T07:47:09.418Z] [POSITIONS] Found 1 pool(s) with open positions
+[2026-04-04T07:47:39.722Z] [POSITIONS] Found 1 pool(s) with open positions
+[2026-04-04T07:48:09.755Z] [POSITIONS] Found 1 pool(s) with open positions
