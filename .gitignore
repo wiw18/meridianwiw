@@ -34,3 +34,5 @@ discord-signals.json
 
 # Claude Code runtime lock
 .claude/scheduled_tasks.lock
+output.log
+state.json.save
